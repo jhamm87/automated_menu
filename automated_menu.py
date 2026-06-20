@@ -19,7 +19,7 @@ print("Your order (Enter Item Number): ", customer_order)
 #Coninuing Order
 continue_order = input("Would you like anything else? (Yes or No) ", ).upper()
 while continue_order == "YES":
-    next_item = input("Would you like to order anything else? (Enter Item Number): ", )
+    next_item = input("What would you like to order? (Enter Item Number): ", )
     if next_item == "1":
         customer_order.append("Hamburger")
     elif next_item == "2":
